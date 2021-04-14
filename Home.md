@@ -14,3 +14,12 @@ Much of this code is forked from the original app. This gives us a base set of c
 * [Android Studio Download](https://developer.android.com/studio)
 * [FTC Documentation](https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki)
 * [JavaDoc (Use 6.1)(This is the meat of what we can do with the robot, how to interact with the robot)](https://first-tech-challenge.github.io/FtcRobotController/)
+
+
+# Phone
+# Swipe up to open
+# Team number currently is 0000. (wifi)
+# Wifi username FTC-RLj
+# Wifi password hawks2020
+
+
