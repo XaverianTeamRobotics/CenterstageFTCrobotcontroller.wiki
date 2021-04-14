@@ -17,9 +17,16 @@ Much of this code is forked from the original app. This gives us a base set of c
 
 
 # Phone
-# Swipe up to open
-# Team number currently is 0000. (wifi)
-# Wifi username FTC-RLj
-# Wifi password hawks2020
+## Unlocking
+Swipe up to open
+## Team numb
+Team number currently is 0000. (wifi)
+## Wifi
+Wifi Network FTC-RLj
+Wifi password hawks2020
+## Connect controller
+Gamepad 1: Option X (Blue one on the bottom)
+Gamepad 2: Option O (Orange one on the right)
+
 
 
