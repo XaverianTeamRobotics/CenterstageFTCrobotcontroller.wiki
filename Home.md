@@ -7,13 +7,14 @@ Much of this code is forked from the original app. This gives us a base set of c
 * [FTC Example Code](https://github.com/XaverianTeamRobotics/FtcRobotController/tree/master/FtcRobotController/src/main/java/org/firstinspires/ftc/robotcontroller/external/samples)
 
 # Links:
+* [JavaDoc (Use 6.1)(This is the meat of what we can do with the robot, how to interact with the robot)](https://first-tech-challenge.github.io/FtcRobotController/)
 * [This Project](https://github.com/XaverianTeamRobotics/FtcRobotController)
 * [Project this is Forked From](https://github.com/FIRST-Tech-Challenge/FtcRobotController)
 * [FTC Programming Resources](https://www.firstinspires.org/resource-library/ftc/technology-information-and-resources) _This is for all programming however, we will be using Android Studio_
 * [Guide for Android Studio with FTC](https://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/android-studio-guide.pdf)
 * [Android Studio Download](https://developer.android.com/studio)
 * [FTC Documentation](https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki)
-* [JavaDoc (Use 6.1)(This is the meat of what we can do with the robot, how to interact with the robot)](https://first-tech-challenge.github.io/FtcRobotController/)
+* [Some kind Redditor's code](https://github.com/DeltaRobotics-9351/SkyStone-States/blob/master/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/hardware/Hardware.java)
 
 
 # Phone
